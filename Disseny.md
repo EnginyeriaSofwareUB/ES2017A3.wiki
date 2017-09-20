@@ -1,6 +1,9 @@
+*TOTEM* (ex TOTEM WARS)
+
+
 Joc local, no online
 
-Joc per torns
+Joc per torns per a 2 jugadors
 
 Cada jugador té diversos personatges (aprox. 5), a cada torn només pot moure un. En cada torn el personatge es pot moure en un rang de distància (variable segons l'objecte equipat).
  Abans que s'acabi o llavors, es pot fer servir un objecte. 
@@ -31,6 +34,7 @@ Personatges:
 Personatges basats en tòtems. Inicialment, cada personatge té X tòtems base (1 pis), que pot millorar consumint la divisa del joc. Aquestes millores permeten afegir pisos fins a un màxim (variable o desactivable), a més de comprar objecte.
 El tòtem base té sempre les mateixes qualitats o stats. Posteriorment, les qualitats es poden modificar amb els nous pisos/tòtems.
 Si un personatge cau fora de l'escenari, mou automàticament.
+Sense peus ni mans (a menys que un objecte ho requereixi); moviment flotant, com botant a l'aire
 
 
 
@@ -40,6 +44,7 @@ Qualitats:
 	b) Atac (afecta com a factor multiplicatiu al poder de les armes) [vermell; goril·la ~ king kong]
 	c) Defensa (afecta com a factor divisor al poder de les armes) [blau; tortuga]
 	d) Moviment (permet saltar i córrer més lluny) [groc; àliga]
+		* tòtem base [negre/gris; cara poc humana o forma senzilla]
 
 
 
@@ -64,7 +69,14 @@ Condicions inicials:
 
 	i) Cada equip té el mateix nombre X (ex. 5) de tòtems base
 	ii) Cada equip té Y diners (mateix nombre).
-	iii) Aquests diners es poden gastar en objectes i mòduls de tòtem (equipables a un tòtem base)
+	iii) Aquests diners es poden gastar en objectes i mòduls de tòtem (equipables a un tòtem base) o guardar per més endavant.
+	iv) Inici del primer torn (es decideix aleatòriament qui comença).
+
+
+
+
+
+
 
 
 
