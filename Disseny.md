@@ -93,7 +93,7 @@ Esquema de torn:
 5) Utilitzar objecte
 
 
-
+[OPCIONAL] Jugador IA
 
 
 
