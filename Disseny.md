@@ -1,14 +1,54 @@
-*TOTEM* (ex TOTEM WARS)
+# Disseny del videojoc Totem Wars (nom modificable)
 
 
-Joc local, no online
+## Introduccció
 
-Joc per torns per a 2 jugadors
+Aquest document presenta els aspectes fonamentals del disseny d'un videojoc per a l'assignatura Enginyeria de Software. El videojoc serà desenvolupat amb el motor Unity i amb l'ordinador com a plataforma objectiu.
 
-Cada jugador té diversos personatges (aprox. 5), a cada torn només pot moure un. En cada torn el personatge es pot moure en un rang de distància (variable segons l'objecte equipat).
- Abans que s'acabi o llavors, es pot fer servir un objecte. 
+## Aspectes fonamentals
 
-Tipus d'objectes:
+La següent llista presenta alguns dels trets bàsics de la jugabilitat del videojoc.
+
+- Joc d'estratègia per torns per a 2 jugadors que comparteixen ordinador (local).
+
+- Cada jugador compta amb diversos personatges que poden moure's i atacar els contrincants per un escenari que pot ser destruit progressivament. Cada torn es pot fer servir únicament un personatge, i guanya el jugador que aconsegueix eliminar tots els personatges de l'equip contrari.
+
+- En cada torn el personatge es pot moure en un rang de distància (variable segons l'objecte equipat), que es consumeix conforme es va desplaçant i saltant per l'escenari. El personatge pot fer servir un objecte en qualsevol moment del torn, però un cop utilitzat el torn queda exhaurit, per molt que no hagués esgotat el rang de distància.
+
+
+## Personatges:
+
+Els personatges basats en tòtems, construccions en forma de torre amb un o varis mòduls, amb una representació visual diferent. Inicialment, cada jugador té X tòtems base (1 pis o mòdul), que pot millorar consumint la divisa del joc. Aquestes millores permeten afegir pisos fins a un màxim (variable o desactivable), a més de comprar objectes.
+
+El tòtem base té sempre les mateixes qualitats o stats, i s'identifica pel seu color negre o gris, poc cridaner. Posteriorment, les qualitats es poden modificar, cada cop que s'afegeixen nous pisos/tòtems.
+
+Si un personatge cau fora de l'escenari, mou automàticament.
+
+Els personatges no tenen peus ni mans (a menys que un objecte ho requereixi); el seu moviment és flotar per l'escenari a una petita distància del terra, com si comptessin amb poders màgics; conforme es mouen es van elevant i descendint lleugerament per simular les passes que fan, i quan salten s'eleven molt més, tant com permeti el salt.
+
+
+## Qualitats dels personatges:
+
+Cada qualitat s'associa a una representació artística (per exemple un animal) amb un color predominant, indicats amb claudàtors.
+
+	a) Vida (health points, quan s'esgoten el personatge mor) [verd; elefant]
+	b) Atac (afecta com a factor multiplicatiu al poder de les armes) [vermell; goril·la]
+	c) Defensa (afecta com a factor divisor al poder de les armes) [blau; tortuga]
+	d) Moviment (permet saltar i córrer més lluny) [groc; àliga]
+	* Base [negre/gris; cara senzilla i poc humana]
+
+
+## Condicions inicials:
+
+	i) Cada equip té el mateix nombre X (ex. 5) de tòtems base.
+	ii) Cada equip té Y diners (mateix nombre).
+	iii) Aquests diners es poden gastar en objectes i mòduls de tòtem (equipables a un tòtem base) o guardar per més endavant.
+	iv) Inici del primer torn (es decideix aleatòriament qui comença).
+
+
+## Tipus d'objectes:
+
+Ara es llisten els diferents tipus d'objectes amb exemples.
 
 	a) D'atac (pistola, mina)
 	b) De moviment (jetpack, ales, bola teletransportadora)
@@ -16,71 +56,26 @@ Tipus d'objectes:
 	d) Curatiu (vitamines, pòcimes, botiquí)
 
 
-Ús d'objectes:
+## Ús d'objectes:
 
-Es consumeixen en el torn que s'utilitzen. Es poden tenir tantes unitats com es comprin, i d'alguns objectes (inicials) tenen unitats infinites.
+Es consumeixen en el torn que s'utilitzen. Es poden tenir tantes unitats com es comprin, i d'alguns objectes (inicials) tenen unitats infinites, per evitar situacions d'impossibilitat d'atac o mobilitat (per exemple un coet per a moure's i una granada per a atacar).
 
-Inventari general; els objectes es gasten en un sol torn. Si un personatge agafa un objecte, l'objecte passa a l'inventari general.
-
-
+Es compta amb un inventari general pel jugador; els objectes es gasten en un sol torn. Si un personatge agafa un objecte, l'objecte passa a l'inventari general, i podrà ser per tant assignat més endavanat a qualsevol personatge del jugador.
 
 
-Objectes inicials: coet, granada
-
-
-
-Personatges:
-
-Personatges basats en tòtems. Inicialment, cada personatge té X tòtems base (1 pis), que pot millorar consumint la divisa del joc. Aquestes millores permeten afegir pisos fins a un màxim (variable o desactivable), a més de comprar objecte.
-El tòtem base té sempre les mateixes qualitats o stats. Posteriorment, les qualitats es poden modificar amb els nous pisos/tòtems.
-Si un personatge cau fora de l'escenari, mou automàticament.
-Sense peus ni mans (a menys que un objecte ho requereixi); moviment flotant, com botant a l'aire
-
-
-
-Qualitats:
-
-	a) Vida (health points, quan s'esgoten el personatge mor) [verd; elefant]
-	b) Atac (afecta com a factor multiplicatiu al poder de les armes) [vermell; goril·la ~ king kong]
-	c) Defensa (afecta com a factor divisor al poder de les armes) [blau; tortuga]
-	d) Moviment (permet saltar i córrer més lluny) [groc; àliga]
-		* tòtem base [negre/gris; cara poc humana o forma senzilla]
-
-
-
-Obtenció objectes:
+## Obtenció objectes:
 
 	a) Compra
-	b) Caixes que apareixen per l'escenari (disseny únic, que pugui contenir qualsevol tipus d'objecte o un explosiu trampa; que es puguin obrir a distància i l'objecte quedi allà per a ser agafat)
+	b) Caixes que apareixen per l'escenari (disseny únic, que pugui contenir qualsevol tipus d'objecte o un explosiu trampa; es poden obrir a distància i l'objecte quedi allà per a ser agafat).
 	
 
-Bonificacions per encertar en l'atac contra un enemic:
+## Bonificacions per encertar en l'atac contra un enemic:
 
-	a) Es guanyen diners proporcionals a la vida treta.
-	b) En cas de mort, bonificació extra (més com més valor tenia)
-
-
+	a) Es guanyen diners proporcionals als punts vida llevats.
+	b) En cas de mort, bonificació extra (més com més valor el personatge).
 
 
-Condició victòria: eliminar tots els altres personatges.
-
-
-Condicions inicials:
-
-	i) Cada equip té el mateix nombre X (ex. 5) de tòtems base
-	ii) Cada equip té Y diners (mateix nombre).
-	iii) Aquests diners es poden gastar en objectes i mòduls de tòtem (equipables a un tòtem base) o guardar per més endavant.
-	iv) Inici del primer torn (es decideix aleatòriament qui comença).
-
-
-
-
-
-
-
-
-
-Esquema de torn:
+## Esquema de torn:
 
 1) Comprar objecte(s)
 
@@ -93,7 +88,9 @@ Esquema de torn:
 5) Utilitzar objecte
 
 
-[OPCIONAL] Jugador IA
+## Qüestions opcionals a considerar
+
+Jugador basat en Intel·ligència Artifical com a contrincant a un jugador humà (a considerar a la meitat del desenvolupament)
 
 
 
