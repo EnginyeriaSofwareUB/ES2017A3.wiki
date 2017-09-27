@@ -129,5 +129,10 @@ Finestra de pausa.
 
 
 
+![](https://preview.ibb.co/cNpGyk/img_20170927_155619_1024.jpg)
+![](https://preview.ibb.co/e3u5r5/img_20170927_155504_697_1024.jpg)
+
+
+
 
 
