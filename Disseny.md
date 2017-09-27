@@ -95,8 +95,37 @@ Jugador basat en Intel·ligència Artifical com a contrincant a un jugador humà
 
 
 
+## Disseny d'interfícies gràfiques
 
+Finestra principal del joc
 
+![](https://preview.ibb.co/eB08Tk/Ventana_principal.png)
+
+***
+
+Finestra de configuració de la partida.
+
+![](https://preview.ibb.co/hTXzZQ/Configuracion_de_la_partida.png)
+
+***
+
+Finestra de joc mostrant la possible posició dels components al joc.
+
+![](https://preview.ibb.co/mrhcM5/Ventana_de_juego.png)
+
+***
+Finestra de la botiga. Des d'aquí es podran comprar objectes.
+![](https://preview.ibb.co/cSq8Tk/Tienda.png)
+
+***
+Finestra d'inventari. Des d'aquí es podran utilitzar els objectes comprats.
+
+![](https://preview.ibb.co/kfUeZQ/Ventana_de_inventario.png)
+
+***
+Finestra de pausa.
+
+![](https://preview.ibb.co/kh1F8k/Ventana_de_pausa.png)
 
 
 
