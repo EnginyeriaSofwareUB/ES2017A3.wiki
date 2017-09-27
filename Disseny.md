@@ -83,15 +83,20 @@ Es compta amb un inventari general pel jugador. Si un personatge agafa un object
 
 3) Assignar objecte
 
-4) Moure
+4) Moure (si l'objecte és de moviment, afecta al moviment en aquest pas)
 
-5) Utilitzar objecte
+5) Utilitzar objecte (si no és de moviment)
 
 
 ## Sistema per determinar el personatge que obté el torn
 
 Tenim una cua que regeix l'ordre en què els personatges obtenen el torn, ordenada segons uns "punts de torn" associats a cada personatge, que comença tenint valor 0 per a tots i que es modifica conforme s'utilitzen objectes; els objectes més poderosos penalitzen amb més punts de torn que els més senzills, de manera que després de fer una acció molt poderosa un personatge trigarà més en poder tornar a tenir el torn. Això fa que no necessàriament hi hagi una alternança contínua de torn entre personatges dels dos jugadors, sinó que el torn es regeixi estrictament pels punts de torn. Aquesta cua és visible a la pantalla (a la HUD del joc) de manera que el jugador pot entendre ràpidament les conseqüències de les seves accions.
 
+
+## Controls jugables [entre claudàtors la opció per defecte]
+
+- Moviment del personatge amb dues tecles, una per direcció [A: moure cap a l'esquerra, D: moure cap a la dreta] i una tecla de salt [Spacebar, com més temps es prem més flotabilitat o "air control"; en cas d'estar equipat un objecte de moviment es reflexa en aquest punt]
+- Atac: un primer botó per marcar que es vol atacar [Left Mouse Button], seguit per una posició de ratolí per definir, juntament amb la posició del personatge, un vector de direcció cap on atacar (com més lluny, més fort és el llançament) [posició del ratolí en pantalla]; finalment, prement de nou el primer botó materialitza l'atac. 
 
 ## Qüestions opcionals a considerar
 
