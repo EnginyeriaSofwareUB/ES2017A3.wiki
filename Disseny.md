@@ -22,7 +22,7 @@ Els personatges basats en tòtems, construccions en forma de torre amb un o vari
 
 El tòtem base té sempre les mateixes qualitats o stats, i s'identifica pel seu color negre o gris, poc cridaner. Posteriorment, les qualitats es poden modificar, cada cop que s'afegeixen nous pisos/tòtems.
 
-Si un personatge cau fora de l'escenari, mou automàticament.
+Si un personatge cau fora de l'escenari, mor automàticament.
 
 Els personatges no tenen peus ni mans (a menys que un objecte ho requereixi); el seu moviment és flotar per l'escenari a una petita distància del terra, com si comptessin amb poders màgics; conforme es mouen es van elevant i descendint lleugerament per simular les passes que fan, i quan salten s'eleven molt més, tant com permeti el salt.
 
@@ -58,9 +58,9 @@ Ara es llisten els diferents tipus d'objectes amb exemples.
 
 ## Ús d'objectes:
 
-Es consumeixen en el torn que s'utilitzen. Es poden tenir tantes unitats com es comprin, i d'alguns objectes (inicials) tenen unitats infinites, per evitar situacions d'impossibilitat d'atac o mobilitat (per exemple un coet per a moure's i una granada per a atacar).
+S'assignen als personatges individualment i duren una quantitat de torns predefinida per a cada tipus d'objecte. En cas que no se seleccioni un objecte per a un personatge, aquest tindrà automàticament un dels objectes per defecte, presents al joc en unitats infinites. Es poden tenir tantes unitats com es comprin, i d'alguns objectes (inicials) tenen unitats infinites, per evitar situacions d'impossibilitat d'atac o mobilitat (per exemple un coet per a moure's i una granada per a atacar). Un personatge només pot tenir assignat un sol objecte en un cert moment, tot i que es pot donar el cas que els efectes d'un objecte anterior encara perdurin, però com ja s'ha usat materialment ja es pugui assignar un nou (exemple: objecte barrera defensiva; en ser utilitzada s'aplica i el seu efecte dura varis torns, però el personatge podrà ser equipat amb un altre objecte, per exemple una pistola).
 
-Es compta amb un inventari general pel jugador; els objectes es gasten en un sol torn. Si un personatge agafa un objecte, l'objecte passa a l'inventari general, i podrà ser per tant assignat més endavanat a qualsevol personatge del jugador.
+Es compta amb un inventari general pel jugador. Si un personatge agafa un objecte, l'objecte passa a l'inventari general, i podrà ser per tant assignat més endavanat a qualsevol personatge del jugador.
 
 
 ## Obtenció objectes:
@@ -79,13 +79,18 @@ Es compta amb un inventari general pel jugador; els objectes es gasten en un sol
 
 1) Comprar objecte(s)
 
-2) Seleccionar personatge a moure
+2) Visualitzar personatge que toca moure
 
 3) Assignar objecte
 
 4) Moure
 
 5) Utilitzar objecte
+
+
+## Sistema per determinar el personatge que obté el torn
+
+Tenim una cua que regeix l'ordre en què els personatges obtenen el torn, ordenada segons uns "punts de torn" associats a cada personatge, que comença tenint valor 0 per a tots i que es modifica conforme s'utilitzen objectes; els objectes més poderosos penalitzen amb més punts de torn que els més senzills, de manera que després de fer una acció molt poderosa un personatge trigarà més en poder tornar a tenir el torn. Això fa que no necessàriament hi hagi una alternança contínua de torn entre personatges dels dos jugadors, sinó que el torn es regeixi estrictament pels punts de torn. Aquesta cua és visible a la pantalla (a la HUD del joc) de manera que el jugador pot entendre ràpidament les conseqüències de les seves accions.
 
 
 ## Qüestions opcionals a considerar
