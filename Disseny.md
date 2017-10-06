@@ -37,6 +37,9 @@ Cada qualitat s'associa a una representació artística (per exemple un animal) 
 	d) Moviment (permet saltar i córrer més lluny) [groc; àliga]
 	* Base [negre/gris; cara senzilla i poc humana]
 
+![](https://user-images.githubusercontent.com/17698746/31291304-bf79efe6-aacf-11e7-9971-a3b18c00b975.png)
+
+
 
 ## Condicions inicials:
 
