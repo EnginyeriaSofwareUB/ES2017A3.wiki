@@ -145,4 +145,10 @@ Finestra de pausa.
 ![](https://preview.ibb.co/i0D7ok/img_20170927_155504_697_1024.jpg)
 ![](https://preview.ibb.co/gwzPZQ/img_20170927_155619_1024.jpg)
 
+Esboços d'un fragment de possible mapa d'exemple
+
+
+![](https://user-images.githubusercontent.com/17698746/31299442-b64c0c1e-aaee-11e7-8a1f-212f2e47190b.png)
+Imatge d'un primer mapa
+
 
