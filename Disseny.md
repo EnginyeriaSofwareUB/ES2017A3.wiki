@@ -149,6 +149,8 @@ Esboços d'un fragment de possible mapa d'exemple
 
 
 ![](https://user-images.githubusercontent.com/17698746/31299442-b64c0c1e-aaee-11e7-8a1f-212f2e47190b.png)
-Imatge d'un primer mapa
+Imatge d'un possible mapa
 
 
+Imatge de la demo funcional de l'Sprint 1
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/Demo/demo.png)
