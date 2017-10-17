@@ -1,4 +1,4 @@
-# Disseny del videojoc Totem Wars (nom modificable)
+# Disseny del videojoc Totem Wars
 
 
 ## Introduccció
