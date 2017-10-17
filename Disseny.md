@@ -152,5 +152,5 @@ Esboços d'un fragment de possible mapa d'exemple
 Imatge d'un possible mapa
 
 
-Imatge de la demo funcional de l'Sprint 1
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/Demo/demo.png)
+Imatge de la demo funcional de l'Sprint 1
