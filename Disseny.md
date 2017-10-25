@@ -148,9 +148,9 @@ Finestra de pausa.
 Esboços d'un fragment de possible mapa d'exemple
 
 
-![](https://user-images.githubusercontent.com/17698746/31299442-b64c0c1e-aaee-11e7-8a1f-212f2e47190b.png)
-Imatge d'un possible mapa
-
-
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/Demo/demo.png)
 Imatge de la demo funcional de l'Sprint 1
+
+
+![](https://user-images.githubusercontent.com/17698746/31967147-50357442-b90d-11e7-9fd1-ac82fc43eeed.png)
+Imatge del mapa de l'Sprint 2
