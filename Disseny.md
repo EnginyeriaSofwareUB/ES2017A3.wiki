@@ -24,7 +24,7 @@ El tòtem base té sempre les mateixes qualitats o stats, i s'identifica pel seu
 
 Si un personatge cau fora de l'escenari, mor automàticament.
 
-Els personatges no tenen peus ni mans (a menys que un objecte ho requereixi); el seu moviment és flotar per l'escenari a una petita distància del terra, com si comptessin amb poders màgics; conforme es mouen es van elevant i descendint lleugerament per simular les passes que fan, i quan salten s'eleven molt més, tant com permeti el salt.
+Els personatges no tenen peus ni mans (a menys que un objecte ho requereixi); el seu moviment és flotar per l'escenari a una petita distància del terra, com si comptessin amb poders màgics.
 
 
 ## Qualitats dels personatges:
@@ -100,10 +100,6 @@ Tenim una cua que regeix l'ordre en què els personatges obtenen el torn, ordena
 
 - Moviment del personatge amb dues tecles, una per direcció [A: moure cap a l'esquerra, D: moure cap a la dreta] i una tecla de salt [Spacebar, com més temps es prem més flotabilitat o "air control"; en cas d'estar equipat un objecte de moviment es reflexa en aquest punt]
 - Atac: un primer botó per marcar que es vol atacar [Left Mouse Button], seguit per una posició de ratolí per definir, juntament amb la posició del personatge, un vector de direcció cap on atacar (com més lluny, més fort és el llançament) [posició del ratolí en pantalla]; finalment, prement de nou el primer botó materialitza l'atac. 
-
-## Qüestions opcionals a considerar
-
-Jugador basat en Intel·ligència Artifical com a contrincant a un jugador humà (a considerar a la meitat del desenvolupament)
 
 
 
