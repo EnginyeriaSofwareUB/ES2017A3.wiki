@@ -9,30 +9,67 @@ Aquest document conté imatges dels documents que resumeixen el treball realitza
 
 Aquest Backlog conté les tasques desenvolupades a l’Sprint 2, amb tot un seguit de dades sobre què s’ha planificat fer i qui ho ha dut a terme.
 
-![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/backlog.png?raw=true)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/backlogPart1.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/backlogPart2.png)
 Figura: Sprint Backlog
 
 ## Sprint Planning
 
 L’Sprint Planning aprofundeix sobre la informació del Backlog: aquelles tasques que es composen de múltiples subtaques que cal relacionar, coordinar i integrar apareixen al Planning amb informació sobre cada subtasca. S’ha considerat que seria redundant incloure aquí les tasques que només es composen d’una única subtasca, ja que tota la informació ja apareix a les seves entrades al Backlog.
 
-![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%201%20Images/Tasques.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/planning.png)
 Figura: Sprint Planning
 
 
 ## Burndown chart
 
-El següent gràfic representa el burnout chart de l’Sprint 2. L’eix x correspon al conjunt discret de dies de l’Sprint (dues setmanes), mentre que l’eix y correspon a quantitats de tasques o d’esforç mesurat en hores, com ara comentarem. Es mostra amb un subgràfic de barres les tasques completades per dia. A més, es mostra un subgràfic de línia corresponent a l’evolució esperada o volguda de les tasques restants per dia (en verd), un altre corresponent a les tasques restants reals (en blau cel) i un altre que mesura l’esforç restant conforme passen els dies (en blau marí), considerant que l’esforç és un nombre d’hores invertit en realitzar les tasques (es mostra com a mitja dels membres del grup, no el total dels 8 components, i es parteix de la quantitat orientativa de 16h totals de mitja per membre ja que el document de presentació de pràctiques demanava un compromís a treballar 8h setmanals, i l’Sprint és de dues setmanes).
+El següent gràfic representa el burnout chart de l’Sprint 2. L’eix x correspon al conjunt discret de dies de l’Sprint (dues setmanes), mentre que l’eix y correspon a quantitats de tasques o d’esforç mesurat en hores, com ara comentarem. Es mostra amb un subgràfic de barres les tasques completades per dia. A més, es mostra un subgràfic de línia corresponent a l’evolució esperada o volguda de les tasques restants per dia (en verd), un altre corresponent a les tasques restants reals (en blau cel) i un altre que mesura l’esforç restant conforme passen els dies (en blau marí), considerant que l’esforç és un nombre d’hores invertit en realitzar les tasques (es mostra com a mitja dels membres del grup, no el total dels 8 components, i es parteix de la quantitat orientativa de 24h totals de mitja per membre ja que el document de presentació de pràctiques demanava un compromís a treballar 8h setmanals, i l’Sprint és de tres setmanes).
 
-![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint1BurndownChart.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/burndownChart2.png)
 Figura: Burndown chart
 
 
 ## Retrospectiva
 
-Hem detectat, però, com a punt negatiu o que necessita ser vigilat, que cal especificar tasques concretes d'integració d'elements que combinen disseny i programació, perquè sinó no s'acaben fent a l'Sprint, en tant que no s'han reflexat com a tasques individuals. Això ho hem trobat per exemple en tenir un disseny d'una pantalla de pop-up de sortida del joc (hi havia tasca de disseny) però com que no hi havia tasca de la integració (implementació) encara no s'ha fet. Per tant, per a l'Sprint 2 sí que hem especificat tasques d'integració perquè tot s'acabi fent tant en la part de disseny com de programació.
+*TODO: LA RETROSPECTIVA ES FA A LA CLASSE DE REVIEW SPRINT 2*
 
-La nova distribució de tasques, mirant de tenir en compte els aspectes comentats, es pot veure al [Kanban Project](https://github.com/EnginyeriaSofwareUB/ES2017A3/projects/1) de Github (les Verified són les de l'Sprint 2, les de les columnes a l'esquerra són del nou Sprint).
 
-![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%201%20Images/demo.png)
-Figura: Captura de la demo jugable de l’Sprint 1
+
+## Annex d'imatges
+
+En aquest annex es mostren les imatges que alguns membres del grup han penjat a Github associades a les seves tasques (bàsicament aquelles que generen elements visuals).
+
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/islandsWithTexture.png)
+Figura: Nova texturització de les illes del mapa (ara cadascuna representa una temàtica diferent)
+
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/weightStone.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/magmaRocks.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/snowman.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/skull.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/trunk.png)
+
+Figures: objectes d’escena associats a la temàtica de cada illa
+
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/islandsWithSceneObjects.png)
+Figura: Illes amb la nova texturització temàtica I objectes d’escena
+
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/itemBox.jpg)
+
+Figura: Caixa d’objectes
+
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/bomb.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/rocket.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/shield.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/vitamin.png)
+
+Figura: objectes bàsics pels personatges
+
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/endScreen.png)
+
+Figura: Fons o base de la pantalla de fi de joc
