@@ -9,7 +9,7 @@ Aquest document conté imatges dels documents que resumeixen el treball realitza
 
 Aquest Backlog conté les tasques desenvolupades a l’Sprint 2, amb tot un seguit de dades sobre què s’ha planificat fer i qui ho ha dut a terme.
 
-![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%201%20Images/Sprint%20Backlog.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/backlog.png?raw=true)
 Figura: Sprint Backlog
 
 ## Sprint Planning
