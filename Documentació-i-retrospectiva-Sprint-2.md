@@ -31,8 +31,9 @@ Figura: Burndown chart
 
 ## Retrospectiva
 
-*TODO: LA RETROSPECTIVA ES FA A LA CLASSE DE REVIEW SPRINT 2*
+En aquest Sprint ha donat temps ha fer totes les tasques planificades i alguna d'extra que ha donat temps a fer ja que aquest Sprint era més llarg (3 setmanes enlloc de les 2 habituals). Això suma un total de 22 tasques repartides entre els 8 membres, tot i que les 2 darreres s'han entregat l'últim dia quan el burn down chart ja estava fet i per tant sortien com no fetes, però finalment s'han fet.
 
+Com a punt a millorar, caldria millorar la gestió del temps en el sentit de no deixar algunes tasques pel final, ja que s'han hagut d'arreglar errors a l'últim moment. Caldria comprometre's a tenir tots els isssues fets un parell de dies abans de l'entrega per evitar problemes al darrer moment.
 
 
 ## Annex d'imatges
