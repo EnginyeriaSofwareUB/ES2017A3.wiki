@@ -73,3 +73,6 @@ Figura: objectes bàsics pels personatges
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint2/Sprint2/endScreen.png)
 
 Figura: Fons o base de la pantalla de fi de joc
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/Demo/TotemWars.png?raw=true)
+Figura: Captura de la demo jugable de l’Sprint 2
