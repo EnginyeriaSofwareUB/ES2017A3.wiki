@@ -48,19 +48,26 @@ Figures: objectes d'atac
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/double_shield.png)
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/igloo.png)
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/angel.png)
+
 Figures: objectes de defensa
 
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/jetpack.png)
+
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/teleport_ball.png)
+
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/thunder.png)
+
 Figures: objectes de desplaçament
 
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/objectes_curacio.png)
+
 Figura: objectes de curació
 
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/UI_hotbar.png)
-![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/UI_inventory.png)
-Figura: barra de torns dels personatges
-
 
 Figura: inventari
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/UI_inventory.png)
+
+Figura: barra de torns dels personatges
+
