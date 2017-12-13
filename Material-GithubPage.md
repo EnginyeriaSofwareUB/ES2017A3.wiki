@@ -37,32 +37,53 @@
 
 * Bomba: explota al moment d'impactar
 
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/bomb.png)
 
 * Granada: explota uns instants després d'impactar
 
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/grenade.png)
+
 * Bomba adhesiva: s'enganxa a una superfície i explota en ser trepitjada
 
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/semtex.png)
+
 * Míssil: segueix una trajectòria recta fins que impacta
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/missil.png)
 
 
 ## Objectes de defensa:
 
 * Escut: fa de barrera física que protegeix d'impactes de projectils
 
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/shield.png)
+
 * Escut doble: protegeix d'impactes de projectils per esquerra i dreta
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/double_shield.png)
 
 * Iglú: protegeix completament el mòdul superior d'un tòtem
 
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/igloo.png)
+
 * Àngel: dura 5 torns i permet reviure si es mor mentre es porta
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/angel.png)
 
 
 ## Objectes de moviment:
 
 * Coet: permet propulsar-se i arribar més alt
 
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/jetpack.png)
+
 * Raig: augmenta la velocitat i la capacitat de salt mentre dura
 
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/thunder.png)
+
 * Bola teletransportadora: teletransporta el personatge allà on cliqui
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/teleport_ball.png)
 
 
 ## Objectes de curació:
@@ -70,3 +91,4 @@
 * Vitamina: cura part de la vida del personatge
 
 * Botiquín: cura més que la vitamina
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/objectes_curacio.png)
