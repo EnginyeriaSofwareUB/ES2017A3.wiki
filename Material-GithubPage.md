@@ -101,3 +101,17 @@
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%201%20Images/totem_showcase.png)
 
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%202/Sprint2/magmaRocks.png)
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%202/Sprint2/skull.png)
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%202/Sprint2/snowman.png)
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%202/Sprint2/trunk.png)
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%202/Sprint2/weightStone.png)
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/2aa62e85bfdffaa3b8157ffa2fdc5c6d78e86eca/ScrumDocs/imagesSprint5/1.png)
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/2aa62e85bfdffaa3b8157ffa2fdc5c6d78e86eca/ScrumDocs/imagesSprint5/2.png)
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/2aa62e85bfdffaa3b8157ffa2fdc5c6d78e86eca/ScrumDocs/imagesSprint5/3.png)
