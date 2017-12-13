@@ -92,3 +92,12 @@
 
 * Botiquín: cura més que la vitamina
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/develop/ScrumDocs/Sprint%203/Annex%20imatges/objectes_curacio.png)
+
+
+## Annex d'imatges
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%201%20Images/totem_example.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%201%20Images/totem_modules.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%201%20Images/totem_showcase.png)
+
+![](https://github.com/EnginyeriaSofwareUB/ES2017A3/blob/master/ScrumDocs/Sprint%202/Sprint2/magmaRocks.png)
