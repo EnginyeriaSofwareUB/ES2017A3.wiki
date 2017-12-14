@@ -8,6 +8,8 @@
 
 - Els personatges són tòtems formats per diferents mòduls, sent cada mòdul un animal diferent amb habilitats diferents. La combinació de tots els mòduls dóna tòtems amb qualitats diferents.
 
+![](https://raw.githubusercontent.com/EnginyeriaSofwareUB/ES2017A3/9cf80591fa258600b5ff950450aa392769097112/ScrumDocs/imagesSprint5/TotemsAmbModuls.png)
+
 
 ## Personatges:
 
